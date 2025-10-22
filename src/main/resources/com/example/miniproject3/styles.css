@@ -1,0 +1,19 @@
+#loginBtn {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+#loginBtn:hover {
+    -fx-background-color: rgba(93, 226, 210, 0.6);
+}
+.button {
+    -fx-background-color: white;
+    -fx-text-fill: #3f5166;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: rgba(83, 135, 163, 0.78);
+    -fx-text-fill: #ffffff;
+}
